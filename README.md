@@ -29,6 +29,13 @@
 
 > 说明：由于 `DolphinQ.exe` 以管理员权限运行，本程序会按 Windows UIPI 规范请求管理员权限，以便正常发送托盘退出指令或控制窗口。
 
+## 下载使用
+
+前往 [GitHub Releases](https://github.com/sany1i/dolphin-auto-pause/releases/latest) 下载预编译成品（Windows 10 / 11 x64，零外部依赖，双击即用）：
+
+- `DolphinAutoPause-v1.0.0.exe`：单文件可执行程序，下载后直接运行即可。
+- `DolphinAutoPause-v1.0.0-win-x64.zip`：便携压缩包（含 `海豚自动暂停.exe`、`README.md` 与 `LICENSE`），解压后运行。
+
 ## 从源码编译
 
 需要 Windows 10 / 11（自带 .NET Framework 4.x 与 `csc.exe`）：
