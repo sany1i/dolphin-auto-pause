@@ -1,0 +1,12 @@
+config.json
+config.json.tmp
+auto_pause.log
+auto_pause.log.old
+*.exe
+*.tmp
+*.log
+*.user
+*.suo
+.vs/
+bin/
+obj/
